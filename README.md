@@ -2,7 +2,7 @@
 
 
 <img width="674" height="436" alt="Senza titolo 22_20261208172739" src="https://github.com/user-attachments/assets/c3d74632-8b32-48b3-a61a-0de0042305b2" />
-ㅤㅤㅤㅤㅤㅤ𝓡𝓮𝓷 / 𝓿𝓮𝓵𝓿𝓮𝓽𝓽𝓮 / 𝓴𝓲𝓷 𝓷𝓪𝓶𝓮𝓼
+ㅤㅤㅤㅤㅤㅤ𝓡𝓮𝓷 / 𝓴𝓲𝓷 𝓷𝓪𝓶𝓮𝓼
 
 ㅤㅤㅤㅤㅤㅤㅤ<img width="26" height="21" alt="oq1tho" src="https://github.com/user-attachments/assets/7d922e04-74e6-46fa-b293-2e154d5daf1b" />   𝑺𝒕𝒓𝒊𝒄𝒕𝒍𝒚 𝒅𝒏𝒊  <img width="26" height="21" alt="qh58yt" src="https://github.com/user-attachments/assets/80f7b7c3-920f-4e41-9865-04dd5ff868df" />
 
